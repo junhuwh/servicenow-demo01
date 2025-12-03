@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="ignore_baseline=true" db_object_id="9bfd8c8483a9b650593d5860ceaad3d3" extends="cmdb_qb_result_base" label="test01-Query Results" max_length="40" name="u_cmdb_qb_result_4cbac7eaf3b494b183b7d3b75936276bc21ac01f" type="collection">
+        <element attributes="encode_utf8=false" label="Service 1" max_length="32" name="x_1047713_user_o_0_u_service_1" reference="cmdb_ci_service" reference_cascade_rule="none" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Service 1_Change Request 1" max_length="40" name="x_1047713_user_o_0_u_rel_service_1_change_request_1" type="string"/>
+        <element attributes="encode_utf8=false" label="Catalog Task 1" max_length="32" name="x_1047713_user_o_0_u_catalog_task_1" reference="sc_task" reference_cascade_rule="none" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Service 1_Catalog Task 1" max_length="40" name="x_1047713_user_o_0_u_rel_service_1_catalog_task_1" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Service 1_Incident 1" max_length="40" name="x_1047713_user_o_0_u_rel_service_1_incident_1" type="string"/>
+        <element attributes="encode_utf8=false" label="Change Request 1" max_length="32" name="x_1047713_user_o_0_u_change_request_1" reference="change_request" reference_cascade_rule="none" type="reference"/>
+        <element attributes="encode_utf8=false" label="Incident 1" max_length="32" name="x_1047713_user_o_0_u_incident_1" reference="incident" reference_cascade_rule="none" type="reference"/>
+    </element>
+</database>

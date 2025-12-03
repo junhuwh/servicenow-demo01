@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_1047713_user_o_0_user_onboard_computer_request</name>
+        <operation display_value="read">read</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-03 02:45:40</sys_created_on>
+        <sys_id>149e4b8e83613210593d5860ceaad357</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1047713_user_o_0_user_onboard_computer_request</sys_name>
+        <sys_package display_value="User Onboard Computer Request" source="x_1047713_user_o_0">6ba31fe383553650593d5860ceaad396</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="User Onboard Computer Request">6ba31fe383553650593d5860ceaad396</sys_scope>
+        <sys_update_name>sys_security_acl_149e4b8e83613210593d5860ceaad357</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-03 02:45:40</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="User Onboard Computer Request">6ba31fe383553650593d5860ceaad396</application>
+        <file_path/>
+        <instance_id>9e985e9cdb82f954ae4c9027c59619d2</instance_id>
+        <instance_name>dev189887</instance_name>
+        <name>sys_security_acl_149e4b8e83613210593d5860ceaad357</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Existing</local_or_existing><name>x_1047713_user_o_0_user_onboard_computer_request</name><operation display_value="read">read</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-12-03 02:45:40</sys_created_on><sys_id>149e4b8e83613210593d5860ceaad357</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1047713_user_o_0_user_onboard_computer_request</sys_name><sys_package display_value="User Onboard Computer Request" source="x_1047713_user_o_0">6ba31fe383553650593d5860ceaad396</sys_package><sys_policy/><sys_scope display_value="User Onboard Computer Request">6ba31fe383553650593d5860ceaad396</sys_scope><sys_update_name>sys_security_acl_149e4b8e83613210593d5860ceaad357</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-12-03 02:45:40</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>-418157518</payload_hash>
+        <record_name>x_1047713_user_o_0_user_onboard_computer_request</record_name>
+        <reverted_from/>
+        <source>6fa31fe383553650593d5860ceaad39a</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-03 02:45:40</sys_created_on>
+        <sys_id>5c9e4b8e83613210593d5860ceaad35b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ae219ea2c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-03 02:45:40</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>1c9e4b8e9d613210970086dc1d1f0b5a</update_guid>
+        <update_guid_history>1c9e4b8e9d613210970086dc1d1f0b5a:-418157518</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-03 03:03:46</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>3a3a10a8139a4a4aac8eae7e01f9f699</sys_id>
+        <sys_metadata>149e4b8e83613210593d5860ceaad357</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1047713_user_o_0_user_onboard_computer_request</sys_name>
+        <sys_package display_value="User Onboard Computer Request" source="x_1047713_user_o_0">6ba31fe383553650593d5860ceaad396</sys_package>
+        <sys_parent display_value="">5f8ec78e83613210593d5860ceaad3ff</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="User Onboard Computer Request">6ba31fe383553650593d5860ceaad396</sys_scope>
+        <sys_scope_delete display_value="">01d8c01e7f924108912b0d84be9a18c9</sys_scope_delete>
+        <sys_update_name>sys_security_acl_149e4b8e83613210593d5860ceaad357</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_149e4b8e83613210593d5860ceaad357">5c9e4b8e83613210593d5860ceaad35b</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-03 03:03:46</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
