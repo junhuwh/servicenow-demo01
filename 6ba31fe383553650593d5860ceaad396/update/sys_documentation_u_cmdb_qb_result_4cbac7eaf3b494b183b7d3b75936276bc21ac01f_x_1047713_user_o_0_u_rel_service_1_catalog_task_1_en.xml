@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="x_1047713_user_o_0_u_rel_service_1_catalog_task_1" label="Service 1_Catalog Task 1" language="en" table="u_cmdb_qb_result_4cbac7eaf3b494b183b7d3b75936276bc21ac01f">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>x_1047713_user_o_0_u_rel_service_1_catalog_task_1</element>
+            <help/>
+            <hint/>
+            <label>Service 1_Catalog Task 1</label>
+            <language>en</language>
+            <name>u_cmdb_qb_result_4cbac7eaf3b494b183b7d3b75936276bc21ac01f</name>
+            <plural>Service 1_Catalog Task 1s</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-26 07:36:27</sys_created_on>
+            <sys_id>a7fd04c483a9b650593d5860ceaad342</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Service 1_Catalog Task 1</sys_name>
+            <sys_package display_value="User Onboard Computer Request" source="x_1047713_user_o_0">6ba31fe383553650593d5860ceaad396</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="User Onboard Computer Request">6ba31fe383553650593d5860ceaad396</sys_scope>
+            <sys_update_name>sys_documentation_u_cmdb_qb_result_4cbac7eaf3b494b183b7d3b75936276bc21ac01f_x_1047713_user_o_0_u_rel_service_1_catalog_task_1_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-26 07:36:27</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

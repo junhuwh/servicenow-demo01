@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>Query Results</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Query Results</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Query Builder Results" name="Query Builder Results">656107e10ce032108bb2ce4d4ed10ecb</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-26 07:31:57</sys_created_on>
+        <sys_id>29fc8c0483a9b650593d5860ceaad395</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Query Results</sys_name>
+        <sys_package display_value="User Onboard Computer Request" source="x_1047713_user_o_0">6ba31fe383553650593d5860ceaad396</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="User Onboard Computer Request">6ba31fe383553650593d5860ceaad396</sys_scope>
+        <sys_update_name>sys_wizard_answer_29fc8c0483a9b650593d5860ceaad395</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-26 07:31:57</sys_updated_on>
+        <table/>
+        <target_url>u_cmdb_qb_result_c0a5d503a92a1ff831c61f19db113d8aa03f1d6e.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>
